@@ -26,6 +26,8 @@ Four teams appear under two names, such as Delhi Daredevils and Delhi Capitals. 
 
 `data/ipl_matches.csv` has the results of 1,243 IPL matches from 2008 to 2026. It has no scores, players or pitch information, so it cannot say why a team won.
 
+**Source:** the file was probably downloaded from Kaggle, but the exact dataset page was not recorded, so its author and license are not confirmed here. Several public IPL datasets cover the same 1,243 matches, and some of them credit [Cricsheet](https://cricsheet.org) as the original source. If you recognise this file as yours, please open an issue and it will be credited.
+
 ## Run it
 
 ```bash
